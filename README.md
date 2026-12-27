@@ -49,7 +49,7 @@ From version 0.4.8, the app tells you when there is a new version and downloads 
 
 - The app talks to your router directly. There is no account, and no server that collects your data.
 - Your router password stays on your phone, encrypted, and only if you choose to have it remembered.
-- It uses the internet to check for updates here on GitHub, and for the tools you start yourself, such as the speed test.
+- On the internet, it contacts GitHub to look for updates and Google's connectivity check to see whether your internet works. The tools you start yourself contact what they test: the speed test uses Cloudflare.
 
 ## Suggestions and contributions
 

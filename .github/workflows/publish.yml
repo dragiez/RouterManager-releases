@@ -1,0 +1,45 @@
+name: Publish
+
+# Turns an APK handed over on the "incoming" branch into a release, then removes the branch.
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the APK
+        id: apk
+        run: |
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          apk=$(ls incoming/*.apk)
+          # Phones only accept updates signed with this key.
+          "$tools/apksigner" verify --print-certs "$apk" | grep -q a23af534a5c4b9ea5e014824339740ef9f7aea7b0f38feb08d2b88fba8f9dbb9
+          badging=$("$tools/aapt2" dump badging "$apk")
+          grep -q "^package: name='com.dragiez.routermanager' " <<< "$badging"
+          if grep -q debuggable <<< "$badging"; then echo "::error::This is a debug build"; exit 1; fi
+          version=$(sed -n "s/^package: .*versionName='\([^']*\)'.*/\1/p" <<< "$badging")
+          [ "$apk" = "incoming/RouterManager-$version.apk" ]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Publish
+        env:
+          VERSION: ${{ steps.apk.outputs.version }}
+        run: |
+          gh release create "v$VERSION" "incoming/RouterManager-$VERSION.apk" --target main --title "Router Manager $VERSION" --notes-file incoming/notes.md
+
+      - name: Remove the branch
+        if: always()
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/incoming"
