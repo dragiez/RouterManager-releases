@@ -38,7 +38,12 @@ jobs:
         env:
           VERSION: ${{ steps.apk.outputs.version }}
         run: |
-          gh release create "v$VERSION" "incoming/RouterManager-$VERSION.apk" --target main --title "Router Manager $VERSION" --notes-file incoming/notes.md
+          apk="incoming/RouterManager-$VERSION.apk"
+          # What the app reads to find out about a new version.
+          grep '^- ' incoming/notes.md | sed 's/^- //' |
+            jq -R . | jq -s --arg version "$VERSION" --arg sha256 "$(sha256sum "$apk" | cut -d' ' -f1)" --argjson size "$(stat -c %s "$apk")" \
+              '{version: $version, notes: ., size: $size, sha256: $sha256}' > update.json
+          gh release create "v$VERSION" "$apk" update.json --target main --title "Router Manager $VERSION" --notes-file incoming/notes.md
 
       - name: Remove the branch
         if: always()
