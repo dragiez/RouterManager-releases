@@ -1,0 +1,21 @@
+name: Suggest a feature
+description: Something you'd like the app to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      placeholder: I want to switch off the kids' tablets when homework starts, without opening the app.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How could it work?
+      description: Optional. Sketches and examples from other apps are fine.
+  - type: input
+    id: router
+    attributes:
+      label: Router model
+      placeholder: HS8145C5

@@ -1,0 +1,24 @@
+name: Ask for another router
+description: Your router isn't recognised, or parts of the app don't work with it
+labels: [router]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Router model
+      description: Usually on the label underneath.
+    validations:
+      required: true
+  - type: textarea
+    id: works
+    attributes:
+      label: What works and what doesn't?
+    validations:
+      required: true
+  - type: checkboxes
+    id: report
+    attributes:
+      label: Router report
+      description: The app makes one under Tools, Router report. Please don't post it here.
+      options:
+        - label: I have a report and can share it privately

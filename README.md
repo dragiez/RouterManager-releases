@@ -1,0 +1,66 @@
+# Router Manager
+
+Manage your Huawei fibre router from your Android phone: see who is on your Wi-Fi, pause or block devices, and keep an eye on your internet.
+
+**[Download the latest version](https://github.com/dragiez/RouterManager-releases/releases/latest)** · [What's new](https://github.com/dragiez/RouterManager-releases/releases) · [Suggest something](https://github.com/dragiez/RouterManager-releases/issues/new/choose)
+
+<p>
+  <img src="images/home.png" width="24%" alt="Home screen with the live speed, fibre signal and devices online">
+  <img src="images/bandwidth.png" width="24%" alt="Bandwidth monitor with the speed right now and data used per day">
+  <img src="images/watchdog.png" width="24%" alt="Internet watchdog with how long the line has been up and a list of drops">
+  <img src="images/tools.png" width="24%" alt="Tools, such as speed test, ping and network scan">
+</p>
+
+## Features
+
+- **Devices:** see who is online, rename devices, block them from the Wi-Fi, or pause their internet while they stay connected
+- **Access list:** block chosen devices, or allow only the ones you pick
+- **Schedules:** pause or block a device at set times
+- **Bandwidth monitor:** live speed, and data used per day and month
+- **Internet watchdog:** how long the line has been up, a log of drops, and an alert when it goes down
+- **Wi-Fi:** change its name and password, or share it with guests by QR code
+- **Router:** fibre signal, fixed IP addresses, port forwarding and restart
+- **Tools:** speed test, ping, traceroute, DNS lookup and network scan
+- **Alerts** when a new device joins, **biometric sign-in**, and light, dark and colour themes
+
+You can look around without a router: choose *Try a demo* on the first screen.
+
+## Will it work with my router?
+
+You need Android 8 or newer, and a Huawei router with the usual web page for settings, often at `192.168.100.1`.
+
+| Model | Status |
+| --- | --- |
+| HS8145C5 | In use. The app is mainly developed for this model |
+| EG8141A5 | In use |
+| Other Huawei fibre models | May work, as many share the same pages |
+
+What you can change depends on the router's firmware and on the login your provider gave you. If the app can't do something on your router, it says so.
+
+## Install
+
+1. Download the `.apk` file from the [latest release](https://github.com/dragiez/RouterManager-releases/releases/latest) on your phone.
+2. Open it. The first time, Android asks you to allow installing apps from your browser or file manager.
+3. Connect to your home Wi-Fi, open the app and sign in with your router's username and password.
+
+From version 0.4.8, the app tells you when there is a new version and downloads it for you. Android always asks before it installs anything.
+
+## Privacy
+
+- The app talks to your router directly. There is no account, and no server that collects your data.
+- Your router password stays on your phone, encrypted, and only if you choose to have it remembered.
+- It uses the internet to check for updates here on GitHub, and for the tools you start yourself, such as the speed test.
+
+## Suggestions and contributions
+
+Ideas, bug reports and pull requests are welcome.
+
+This repository holds the finished app, not its source code, so a pull request can't change the app itself. It is still a good way to improve this page, translate it, or propose something in writing. For everything else, [open an issue](https://github.com/dragiez/RouterManager-releases/issues/new/choose). See [CONTRIBUTING.md](CONTRIBUTING.md) for what helps most.
+
+**Everything posted here is public.** Never post your router's password, and don't attach a router report.
+
+## Good to know
+
+Router Manager is an independent project. It is not made, endorsed or supported by Huawei or by any internet provider. Use it only on a router you own or are allowed to manage. It comes without a warranty.
+
+The licences of the font, icons and QR code library it uses are in [licenses](licenses).
