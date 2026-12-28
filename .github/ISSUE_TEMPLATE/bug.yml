@@ -26,8 +26,8 @@ body:
   - type: input
     id: router
     attributes:
-      label: Router model
-      placeholder: HS8145C5
+      label: Router brand and model
+      placeholder: Usually on the label underneath
     validations:
       required: true
   - type: input

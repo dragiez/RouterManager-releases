@@ -1,6 +1,8 @@
 # Router Manager
 
-Manage your Huawei fibre router from your Android phone: see who is on your Wi-Fi, pause or block devices, and keep an eye on your internet.
+Manage your home router from your Android phone: see who is on your Wi-Fi, pause or block devices, and keep an eye on your internet.
+
+The goal is one app for every router, whatever its make. Only a few models have full control today, and suggestions decide which come next.
 
 **[Download the latest version](https://github.com/dragiez/RouterManager-releases/releases/latest)** · [What's new](https://github.com/dragiez/RouterManager-releases/releases) · [Suggest something](https://github.com/dragiez/RouterManager-releases/issues/new/choose)
 
@@ -19,7 +21,7 @@ Manage your Huawei fibre router from your Android phone: see who is on your Wi-F
 - **Bandwidth monitor:** live speed, and data used per day and month
 - **Internet watchdog:** how long the line has been up, a log of drops, and an alert when it goes down
 - **Wi-Fi:** change its name and password, or share it with guests by QR code
-- **Router:** fibre signal, fixed IP addresses, port forwarding and restart
+- **Router:** signal and connection details, fixed IP addresses, port forwarding and restart
 - **Tools:** speed test, ping, traceroute, DNS lookup and network scan
 - **Alerts** when a new device joins, **biometric sign-in**, and light, dark and colour themes
 
@@ -27,13 +29,16 @@ You can look around without a router: choose *Try a demo* on the first screen.
 
 ## Will it work with my router?
 
-You need Android 8 or newer, and a Huawei router with the usual web page for settings, often at `192.168.100.1`.
+You need Android 8 or newer. How much works depends on the router:
 
-| Model | Status |
+| Router | Status |
 | --- | --- |
-| HS8145C5 | In use. The app is mainly developed for this model |
-| EG8141A5 | In use |
-| Other Huawei fibre models | May work, as many share the same pages |
+| HS8145C5 | Full control. The app is mainly developed for this model |
+| EG8141A5 | Works, with the features its login allows |
+| Models with the same settings pages, such as EG8247H5 | May work, not tested |
+| Any other router | Not yet. The tools work on any network, such as speed test, ping and network scan |
+
+**Yours isn't listed?** [Ask for it](https://github.com/dragiez/RouterManager-releases/issues/new?template=router.yml). Not every router can be supported, as some don't let an app control them, but knowing which ones people have is how the list grows.
 
 What you can change depends on the router's firmware and on the login your provider gave you. If the app can't do something on your router, it says so.
 
@@ -53,7 +58,7 @@ From version 0.4.8, the app tells you when there is a new version and downloads 
 
 ## Suggestions and contributions
 
-Ideas, bug reports and pull requests are welcome.
+Ideas, bug reports, requests for new routers and pull requests are welcome.
 
 This repository holds the finished app, not its source code, so a pull request can't change the app itself. It is still a good way to improve this page, translate it, or propose something in writing. For everything else, [open an issue](https://github.com/dragiez/RouterManager-releases/issues/new/choose). See [CONTRIBUTING.md](CONTRIBUTING.md) for what helps most.
 
@@ -61,6 +66,6 @@ This repository holds the finished app, not its source code, so a pull request c
 
 ## Good to know
 
-Router Manager is an independent project. It is not made, endorsed or supported by Huawei or by any internet provider. Use it only on a router you own or are allowed to manage. It comes without a warranty.
+Router Manager is an independent project. It is not made, endorsed or supported by any router maker or internet provider. Use it only on a router you own or are allowed to manage. It comes without a warranty.
 
 The licences of the font, icons and QR code library it uses are in [licenses](licenses).

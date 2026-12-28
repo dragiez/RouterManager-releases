@@ -12,7 +12,11 @@ Thank you for helping. This repository holds the app's releases and its public p
 
 ## Get another router supported
 
-[Tell us its model](https://github.com/dragiez/RouterManager-releases/issues/new?template=router.yml). The app can make a report of the router's pages under Tools, Router report. It blanks personal details, but please don't post it here. Just mention that you have one.
+The app is meant to work with as many routers as possible, whatever their make. [Tell us which one you have](https://github.com/dragiez/RouterManager-releases/issues/new?template=router.yml): its brand, its model, and what you'd most like to control.
+
+From version 0.4.12, the app can make a report on any router: open the sign-in screen, check the address and tap *Make a router report*. You don't need to sign in. The report shows how the router works, with personal details blanked. Please don't post it here. Just mention that you have one.
+
+Some routers can't be supported, because they don't let an app control them. A request still helps, as it shows which ones people have.
 
 ## Pull requests
 

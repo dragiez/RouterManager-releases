@@ -1,24 +1,40 @@
 name: Ask for another router
-description: Your router isn't recognised, or parts of the app don't work with it
+description: Your router isn't supported yet, or parts of the app don't work with it
 labels: [router]
 body:
+  - type: markdown
+    attributes:
+      value: Any make is welcome. Not every router can be supported, but requests decide which are looked at next. This page is public, so leave out passwords and serial numbers.
   - type: input
     id: model
     attributes:
-      label: Router model
-      description: Usually on the label underneath.
+      label: Router brand and model
+      description: Usually on the label underneath, or behind the battery of a portable one.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of router is it?
+      options:
+        - Fibre router
+        - DSL or cable router
+        - Wi-Fi router or mesh
+        - 4G or 5G home router
+        - Portable Wi-Fi
+        - Not sure
     validations:
       required: true
   - type: textarea
     id: works
     attributes:
-      label: What works and what doesn't?
+      label: What happens in the app, and what would you most like to control?
     validations:
       required: true
   - type: checkboxes
     id: report
     attributes:
       label: Router report
-      description: The app makes one under Tools, Router report. Please don't post it here.
+      description: On the sign-in screen, tap Make a router report. You don't need to sign in. Please don't post it here.
       options:
         - label: I have a report and can share it privately
