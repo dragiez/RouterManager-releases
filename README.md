@@ -36,6 +36,7 @@ You need Android 8 or newer. How much works depends on the router:
 | HS8145C5 | Full control. The app is mainly developed for this model |
 | EG8141A5 | Works, with the features its login allows |
 | Models with the same settings pages, such as EG8247H5 | May work, not tested |
+| Portable 4G Wi-Fi whose settings page is titled "4G WiFi" | New, being tested. Devices, blocking, Wi-Fi settings, signal, battery and data used |
 | Any other router | Not yet. The tools work on any network, such as speed test, ping and network scan |
 
 **Yours isn't listed?** [Ask for it](https://github.com/dragiez/RouterManager-releases/issues/new?template=router.yml). Not every router can be supported, as some don't let an app control them, but knowing which ones people have is how the list grows.
