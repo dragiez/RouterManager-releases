@@ -20,7 +20,7 @@ The goal is one app for every router, whatever its make. Only a few models have 
 - **Schedules:** pause or block a device at set times
 - **Bandwidth monitor:** live speed, and data used per day and month
 - **Internet watchdog:** how long the line has been up, a log of drops, and an alert when it goes down
-- **Wi-Fi:** change its name, password and how many devices can join, see each device's signal strength, or share it with guests by QR code
+- **Wi-Fi:** change its name, password, security and encryption, set how many devices can join, switch it on or off, add one for guests, or share it by QR code
 - **Router:** signal and connection details, fixed IP addresses, port forwarding and restart
 - **Tools:** speed test, ping, traceroute, DNS lookup and network scan
 - **Alerts** when a new device joins, **biometric sign-in**, and light, dark and colour themes
