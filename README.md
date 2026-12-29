@@ -20,8 +20,9 @@ The goal is one app for every router, whatever its make. Only a few models have 
 - **Schedules:** pause or block a device at set times
 - **Bandwidth monitor:** live speed, and data used per day and month
 - **Internet watchdog:** how long the line has been up, a log of drops, and an alert when it goes down
-- **Wi-Fi:** change its name, password, security and encryption, set how many devices can join, switch it on or off, add one for guests, or share it by QR code
-- **Router:** signal and connection details, fixed IP addresses, port forwarding and restart
+- **Wi-Fi:** change its name, password, security and encryption, set how many devices can join, switch it on or off, add one for guests, find the least crowded channel, switch it off at night, or share it by QR code
+- **Router:** signal and connection details, fixed IP addresses, port forwarding, UPnP, front lights and restart
+- **SIM card routers:** text messages, mobile data, 4G/3G choice, data limit, balance codes and battery
 - **Tools:** speed test, ping, traceroute, DNS lookup and network scan
 - **Alerts** when a new device joins, **biometric sign-in**, and light, dark and colour themes
 
@@ -36,12 +37,12 @@ You need Android 8 or newer. How much works depends on the router:
 | HS8145C5 | Full control. The app is mainly developed for this model |
 | EG8141A5 | Works, with the features its login allows |
 | Models with the same settings pages, such as EG8247H5 | May work, not tested |
-| Portable 4G Wi-Fi whose settings page is titled "4G WiFi" | New, being tested. Devices, blocking, Wi-Fi settings, signal, battery and data used |
+| Portable 4G Wi-Fi whose settings page is titled "4G WiFi" | New, being tested. Devices, blocking, Wi-Fi settings, signal, battery, data used, text messages, mobile data and more |
 | Any other router | Not yet. The tools work on any network, such as speed test, ping and network scan |
 
 **Yours isn't listed?** [Ask for it](https://github.com/dragiez/RouterManager-releases/issues/new?template=router.yml). Not every router can be supported, as some don't let an app control them, but knowing which ones people have is how the list grows.
 
-What you can change depends on the router's firmware and on the login your provider gave you. If the app can't do something on your router, it says so.
+What you can change depends on the router's firmware and on the login your provider gave you. The app looks at your router and shows only what it can do there.
 
 ## Install
 
