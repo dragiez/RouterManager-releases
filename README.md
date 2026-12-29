@@ -28,21 +28,43 @@ The goal is one app for every router, whatever its make. Only a few models have 
 
 You can look around without a router: choose *Try a demo* on the first screen.
 
-## Will it work with my router?
+## Supported routers
 
 You need Android 8 or newer. How much works depends on the router:
 
-| Router | Status |
-| --- | --- |
-| HS8145C5 | Full control. The app is mainly developed for this model |
-| EG8141A5 | Works, with the features its login allows |
-| Models with the same settings pages, such as EG8247H5 | May work, not tested |
-| Portable 4G Wi-Fi whose settings page is titled "4G WiFi" | New, being tested. Devices, blocking, Wi-Fi settings, signal, battery, data used, text messages, mobile data and more |
-| Any other router | Not yet. The tools work on any network, such as speed test, ping and network scan |
+| Router | Type | Status |
+| --- | --- | --- |
+| **HS8145C5** | Fibre | ✅ Supported. The app is mainly developed for this model |
+| **EG8141A5** | Fibre | ✅ Supported, with what its login allows |
+| **"4G WiFi" portable router** (its settings page has that title, usually at `192.168.0.1`) | Portable 4G | 🧪 New, being tested |
+| EG8247H5, EG8145V5, HG8145V5, HG8245H | Fibre | ❔ May work, as their settings pages are of the same kind. Not tested yet |
+| Any other router | | 🛠️ Not yet. Only the tools work, such as speed test, ping and network scan |
+
+### What each one can do
+
+✅ in use · 🧪 built and new, still being tried on a real router · – not on this router
+
+| | HS8145C5 | EG8141A5 | "4G WiFi" portable |
+| --- | :-: | :-: | :-: |
+| See, rename and block devices | ✅ | ✅ | 🧪 |
+| Pause a device's internet | ✅ | ✅ | – |
+| Allow only chosen devices | 🧪 | 🧪 | – |
+| Schedules | 🧪 | 🧪 | 🧪 Block only |
+| Live speed and data used | ✅ | ✅ | 🧪 This phone's speed, SIM data used |
+| Wi-Fi name, password and device limit | 🧪 | 🧪 | 🧪 |
+| Wi-Fi channel, Wi-Fi hours, front lights | 🧪 | 🧪 | – |
+| Guest Wi-Fi, Wi-Fi on or off | 🧪 | 🧪 | – |
+| Fixed IP addresses, port forwarding, UPnP | 🧪 | 🧪 | – |
+| Fibre signal | ✅ | ✅ | – |
+| Mobile signal and battery | – | – | 🧪 |
+| Text messages and balance codes | – | – | 🧪 |
+| Mobile data, 4G/3G/2G choice, data limit | – | – | 🧪 |
+| Power saving, switch off, router password | – | – | 🧪 |
+| Restart, and alerts for new devices | ✅ | ✅ | 🧪 |
+
+The app looks at your router when you sign in and shows only what it finds there, so the same model can offer less with another provider or login.
 
 **Yours isn't listed?** [Ask for it](https://github.com/dragiez/RouterManager-releases/issues/new?template=router.yml). Not every router can be supported, as some don't let an app control them, but knowing which ones people have is how the list grows.
-
-What you can change depends on the router's firmware and on the login your provider gave you. The app looks at your router and shows only what it can do there.
 
 ## Install
 
